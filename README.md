@@ -11,16 +11,13 @@
 - **User Authentication**
   - Secure sign-in and sign-out using JWT (JSON Web Tokens).
 
-- **Todo List**
-  - Add, delete, and mark tasks as completed.
-  - Persistent storage using AsyncStorage.
-  - Engaging confetti animation and vibration feedback upon task completion.
 
 - **Document Uploader**
   - Upload PDF documents.
   - Background processing of uploaded files.
   - Secure file handling with JWT authentication.
-
+- **Quiz and Flashcards Feature**
+  - Get instant quiz and flashcards based on your topic
 
 - **Feedback Page**
   - Submit feedback or suggestions.
